@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+fde8054d2ef94a3cb846dc30932c21caffd420a19f52dcd302a8ca7d618b4aec  sc_photoshop_alternatives_recommended_win_lin_v1.0.0.zip
+01dc540d567ae880465eef3c692a6eab0a16bf4e403a8fdfd7d0fc3a3090ed93  install_photoshop_alternatives_recommended.ps1
